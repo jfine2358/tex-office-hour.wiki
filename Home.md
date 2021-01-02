@@ -10,3 +10,5 @@ Here are the Zoom details. Any changes will be published here.
 * Passcode: knuth
 
 We'll celebrate Don Knuth's birthday on [Thursday 14 Jan 2021](2021w02). He was born on 10 January 1938.
+
+By the way, you don't need an account on github to attend the TeX Office Hour. But if you do [sign up](https://github.com/join) you'll be able to contribute to this wiki, and to other [TeX and LaTeX projects](https://github.com/search?q=latex&type=repositories) on github.
