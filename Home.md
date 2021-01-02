@@ -2,8 +2,8 @@
 
 Every Thursday, 6:30 to 7:30pm UK time, I'll be holding a TeX / LaTeX Office Hour on zoom. This will happen until the end of March, and perhaps beyond.
 
-[next meeting (7 Jan 2021)](../2021w01)
-[previous meeting (31 Dec 2020)](../2020w52)
+[next meeting (7 Jan 2021)](2021w01)
+[previous meeting (31 Dec 2020)](2020w52)
 
 
 
