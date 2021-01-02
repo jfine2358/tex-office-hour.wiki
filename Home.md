@@ -9,4 +9,4 @@ Here are the Zoom details. Any changes will be published here.
 * Meeting ID: 785 5125 5396
 * Passcode: knuth
 
-We'll celebrate Don Knuth's birthday on [Thursday 14 Jan 2021](2021w01). He was born on 10 January 1938.
+We'll celebrate Don Knuth's birthday on [Thursday 14 Jan 2021](2021w02). He was born on 10 January 1938.
